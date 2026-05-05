@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Contato</title>
+</head>
+<body>
+    <header>
+        <h1>Cafeteria do Lucca</h1>
+        <p>Aproveite um delicioso café com sua família e amigos.</p>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="precos.html">Preços</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+    <main>
+    <section>
+        <h2>Entre em contato</h2>
+
+        <form action="obrigado.html">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome..." required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail..." required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="Digite seu numero...">
+
+            <label for="assunto">Assunto:</label>
+            <select id="assunto" name="assunto">
+                <option value="">Selecione uma opção</option>
+                <option value="duvida">Dúvida</option>
+                <option value="inscricao">Pedido para entrega</option>
+                <option value="suporte">Contate-nos para seu evento</option>
+                <option value="suporte">Suporte</option>
+            </select>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite o assunto..." rows="5"></textarea>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <p>&copy; 2026, Lucca Baptista de Sousa. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
